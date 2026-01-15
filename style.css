@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@font-face{
+    font-family: Norsebold;
+    src: url(./assets/Norsebold.otf);
+}
+
+.container{
+    display: flex;
+    height: 100vh;
+}
+
+.left-container{
+    flex: 0 0 30%;
+    background-image: url(./assets/background-splash.avif);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    min-width: 300px;
+    display: flex;
+}
+
+.logo-box{
+    flex: 1;
+    height: 120px;
+    position: absolute;
+    width: 100%;
+    background:rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    top: 150px;
+}
+
+.logo-box img {
+    height: 95px;
+    width: 70px;
+}
+
+.logo-box h1 {
+    color: white;
+    opacity: 100%;
+    font-family: Norsebold, sans-serif;
+    font-size: 80px;
+}
+
+.right-container{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding-left: 40px;
+    padding-right: 40px;
+    background-color: rgb(231, 231, 231);
+}
+
+.right-text{
+    margin-top: 15vh;
+    font-weight: 600;
+}
+
+p.bottom-text{
+    margin-top: 20px;
+}
+
+.form-box{
+    background-color: white;
+    margin-left: -40px;
+    margin-right: -40px;
+    margin-top: 50px;
+    padding-bottom: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.form-box h2 {
+    font-weight: 600;
+    font-size: 17px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    width: 100%; /* full width */
+}
+
+.form-element {
+    flex: 1 1 50%; /* grow 1, shrink 1, base width 50% */
+    display: flex;
+    flex-direction: column; /* labels on top, input below */
+    margin-bottom: 10px;
+}
+
+.form-element input {
+    width: 60%;
+}
+
+button {
+    margin: 30px 0;
+    background-color: rgb(1, 78, 1);
+    font-size: 16px;
+    color: white;
+    font-weight: 600;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 5px;
+}
+
+.login-text a {
+    text-decoration: none;
+    color: rgb(69, 69, 225);
+}
+
+a:hover {
+    text-decoration: underline;
+}
